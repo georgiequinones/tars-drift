@@ -1,0 +1,10 @@
+== v29 (mcp-http-server 1.2.4), started with --port only
+bind: *:18929 
+non-loopback <box-lan-ip> initialize: HTTP 200
+loopback, Host: rebind.attacker.test + Origin http://rebind.attacker.test, initialize: HTTP 200
+  same headers, tools/call list_allowed_directories: HTTP 200 -> {"result":{"content":[{"type":"text","text":"Allowed directories:\n/workspace/tars-drift/allowed"}]},"jsonrpc":"2.0","id":2}
+== v30 (mcp-http-server 1.2.5), started with --port only
+bind: 127.0.0.1:18930 
+non-loopback <box-lan-ip> initialize: HTTP 000
+loopback, Host: rebind.attacker.test + Origin http://rebind.attacker.test, initialize: HTTP 200
+  same headers, tools/call list_allowed_directories: HTTP 200 -> {"result":{"content":[{"type":"text","text":"Allowed directories:\n/workspace/tars-drift/allowed"}]},"jsonrpc":"2.0","id":2}

@@ -1,0 +1,6 @@
+node_modules/
+v29/
+v30/
+artifacts/
+allowed/
+*.tgz
